@@ -1,0 +1,10 @@
+{
+ "$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+ "name":"io.github.adiab98/postnero",
+ "title":"Postnero",
+ "description":"Prepare TikTok carousels, check posting slots and schedule approved videos and photos.",
+ "version":"1.0.0",
+ "websiteUrl":"https://postnero.com/connect-agents",
+ "repository":{"url":"https://github.com/adiab98/postnero-examples","source":"github"},
+ "remotes":[{"type":"streamable-http","url":"https://postnero.com/mcp","headers":[{"name":"Authorization","description":"Bearer followed by a space and your private Postnero key","isRequired":true,"isSecret":true}]}]
+}
